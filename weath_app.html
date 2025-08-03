@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="weath_sty.css">
+</head>
+
+<body>
+    
+    <main>
+        <form action="">
+            <input type="text" autocomplete="off" id="ValueSearch">
+            <button>Search</button>
+        </form>
+        
+        <section class="result">
+            <figure class="name" id="city">
+                <figcaption>London</figcaption>
+                <img src="https://flagsapi.com/GB/shiny/32.png" alt="">
+            </figure>
+
+            <figure class="tempe" id="tempe">
+                <img src="http://openweathermap.org/img/wn/10d@4x.png" alt="">
+                <figcaption>
+                    <span>31</span>
+                    <sup>°</sup>
+                </figcaption>
+            </figure>
+            <p class="desc">
+                Cloudy
+            </p>
+
+            <ul>
+                <li>
+                    <span>Clouds</span>
+                    <br>
+                    <span id="clouds">98</span>%
+                </li>
+
+                <li>
+                    <span>Rain</span>
+                    <br>
+                    <span id="rain">2 mm</span>
+                </li>
+
+                <li>
+                    <span>Wind</span>
+                    <br>
+                    <span id="pressu">10</span> Kmph
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="weath_app.js"></script>
+</body>
+
+</html>
